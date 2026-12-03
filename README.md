@@ -6,9 +6,11 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS) na FATEC São Jo
 
 Meu interesse por tecnologia envolve principalmente desenvolvimento back-end, automação, dados e Inteligência Artificial. Gosto de entender o problema antes de propor uma solução, aprender novas ferramentas e contribuir para que o resultado seja útil e sustentável. Durante o primeiro semestre, além das minhas próprias atividades, também apoiei colegas que chegaram à faculdade sem experiência prévia em programação, compartilhando conhecimento e ajudando-os a se desenvolver.
 
-Minha trajetória profissional começou em **abril de 2025, na Hunt Sales**, onde atuei como estagiário em Engenharia de Prompt e Integrações com IA. Trabalhei com agentes de Inteligência Artificial voltados à automação de processos comerciais, integrações com APIs e CRM, além de fluxos de contato com leads por WhatsApp e ligação.
+Minha trajetória profissional começou em **abril de 2025, na Hunt Sales**, onde meu cargo era **Estagiário de TI**. Na prática, minha principal atividade era desenvolver agentes conversacionais de Inteligência Artificial para clientes, integrando-os a CRMs, ERPs e sistemas personalizados. Também trabalhei com engenharia de prompts, integrações por API e automação de processos de atendimento e contato com leads.
 
-Em **novembro de 2025, iniciei meu estágio no IACIT**, na área de Automação de Dados, com atuação em iniciativas de automação, dados e Inteligência Artificial. Nesse ambiente, participo do desenvolvimento de soluções com Python, n8n e tecnologias de IA, apoiando processos de transformação e organização de dados, automações internas e soluções direcionadas a demandas de clientes. Essas experiências complementam minha formação acadêmica e ampliam meu contato com problemas e práticas do ambiente profissional.
+Em **novembro de 2025, iniciei meu estágio na IACIT Soluções Tecnológicas**, na área de Automação de Dados. Desde então, tenho participado de iniciativas que envolvem análise e transformação de dados, treinamento de modelos, automação e desenvolvimento de soluções com Inteligência Artificial. Entre as atividades e frentes de trabalho das quais participei estão o desenvolvimento de sistemas internos, uma plataforma de chamados para clientes com integração a APIs e um chatbot com arquitetura RAG (*Retrieval-Augmented Generation*). Nesse contexto, utilizo tecnologias como Python, n8n e Ollama, ampliando minha experiência com soluções aplicadas a necessidades reais da organização e de seus clientes.
+
+Também conquistei a **certificação CTFL (Certified Tester Foundation Level, versão 4.0)** em setembro de 2026, aprofundando meus conhecimentos em fundamentos e práticas de teste de software.
 
 ## Contatos
 
@@ -27,12 +29,11 @@ Entre meus principais conhecimentos e áreas que desejo continuar aprimorando, d
 * **FastAPI e Flask** – construção de APIs e aplicações web;
 * **ETL e análise de dados** – coleta, limpeza, transformação e organização de dados;
 * **SQL e bancos de dados** – consultas, modelagem e persistência com SQLite, MySQL e PostgreSQL;
-* **Java** – desenvolvimento de aplicações e programação orientada a objetos;
-* **JavaFX e FXML** – construção de interfaces para aplicações desktop;
 * **TypeScript e Node.js/Express** – desenvolvimento de APIs e aplicações;
 * **React** – construção de interfaces web;
 * **Docker e Docker Compose** – conteinerização e organização de ambientes de desenvolvimento;
 * **Inteligência Artificial generativa** – integração de LLMs, agentes, RAG e *function calling*;
+* **Ollama** – execução local de modelos de linguagem e modelos de embeddings;
 * **n8n e automação** – integração de sistemas e criação de fluxos automatizados;
 * **Git e GitHub** – versionamento, colaboração e organização de projetos;
 * **Scrum e gestão de backlog** – refinamento de requisitos, organização de sprints e atuação como Product Owner.
@@ -46,8 +47,6 @@ O projeto do primeiro semestre teve como cliente a própria **Fatec São José d
 O problema consistia em digitalizar dois processos da instituição: o envio, a verificação e o acompanhamento de atestados médicos dos alunos, além do cadastro e da avaliação 360 de equipes Scrum.
 
 Como solução, a equipe desenvolveu o **DevForge**, uma aplicação web em Flask para envio e acompanhamento de atestados, com fluxo de aprovação ou recusa por funcionários, e gerenciamento de equipes Scrum com avaliações 360. A aplicação também permite exportar avaliações e possui áreas administrativas protegidas por senha.
-
-![Tela de seleção do DevForge](https://github.com/user-attachments/assets/7a5aba8d-b1ca-48b9-8fc1-9628fc6dfe87?raw=true)
 
 [Repositório Git](https://github.com/DanielDPereira/API-1)
 
@@ -64,7 +63,7 @@ Como solução, a equipe desenvolveu o **DevForge**, uma aplicação web em Flas
 
 #### Contribuições Pessoais
 
-Atuei como desenvolvedor. Implementei a gravação de atestados na rota `/enviar`, utilizando nomes únicos baseados no RA e timestamp para evitar sobrescrita de arquivos, e ajustei o tratamento das datas de afastamento. Trabalhei na organização dos caminhos de armazenamento e dos arquivos de registro para que funcionassem em diferentes formas de execução da aplicação. Também desenvolvi rotas e telas administrativas para gerenciamento de atestados e equipes Scrum, incluindo o modal de senha em JavaScript. No front-end, contribuí para a padronização do cabeçalho compartilhado entre páginas, ajustes de datas e estrutura das telas de gestão e avaliação.
+Atuei como desenvolvedor e fui responsável por construir a estrutura inicial do sistema de envio de atestados. Configurei o back-end da aplicação e implementei as principais rotas necessárias para receber, registrar e permitir o acompanhamento dos atestados. Essa etapa estabeleceu a base funcional sobre a qual a equipe desenvolveu as demais funcionalidades do sistema. Também contribuí com ajustes posteriores nas páginas e nos componentes compartilhados, incluindo a padronização do cabeçalho, a apresentação de datas e elementos das áreas administrativas.
 
 #### Hard Skills
 
