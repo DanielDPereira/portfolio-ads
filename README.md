@@ -48,7 +48,22 @@ O problema consistia em digitalizar dois processos da instituição: o envio, a 
 
 Como solução, a equipe desenvolveu o **DevForge**, uma aplicação web em Flask para envio e acompanhamento de atestados, com fluxo de aprovação ou recusa por funcionários, e gerenciamento de equipes Scrum com avaliações 360. A aplicação também permite exportar avaliações e possui áreas administrativas protegidas por senha.
 
-[Repositório Git](https://github.com/DanielDPereira/API-1)
+[Repositório Git](https://github.com/DanielDPereira/API-1) · [Vídeo do sistema](https://github.com/user-attachments/assets/8f6cb76a-f5da-4c7f-8d45-6244c00b1d1b)
+
+#### Telas do Sistema
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="images/api1/inicio.png"><img src="images/api1/inicio.png" alt="Tela inicial" width="100%"></a><br><sub>Tela inicial</sub></td>
+    <td width="50%" valign="top"><a href="images/api1/envio-atestado.png"><img src="images/api1/envio-atestado.png" alt="Envio de atestado médico" width="100%"></a><br><sub>Envio de atestado médico</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="images/api1/gestao-atestados.png"><img src="images/api1/gestao-atestados.png" alt="Gestão de atestados" width="100%"></a><br><sub>Gestão de atestados</sub></td>
+    <td width="50%" valign="top"><a href="images/api1/equipes-scrum.png"><img src="images/api1/equipes-scrum.png" alt="Administração das equipes Scrum" width="100%"></a><br><sub>Administração das equipes Scrum</sub></td>
+  </tr>
+</table>
+
+*Capturas da aplicação executada localmente a partir do código do repositório, com dados fictícios.*
 
 #### Tecnologias Utilizadas
 
@@ -87,9 +102,29 @@ O RH gerenciava Planos de Desenvolvimento Individual (PDI) por meio de planilhas
 
 Como solução, desenvolvemos uma aplicação desktop em Java com banco de dados MySQL para centralizar a gestão de PDIs. O sistema permite que o RH gerencie usuários e planos, registre objetivos, avaliações e documentos de evidência, enquanto gestores acompanham o progresso dos colaboradores e consultam indicadores de atingimento de metas.
 
-![Diagrama de classes do sistema de PDI](api2.png)
+[Repositório Git](https://github.com/DanielDPereira/API-2) · [Vídeo do MVP (Sprint 3)](https://youtu.be/meaiycU6ehY)
 
-[Repositório Git](https://github.com/DanielDPereira/API-2)
+#### Telas do Sistema
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="images/api2/login.png"><img src="images/api2/login.png" alt="Login" width="100%"></a><br><sub>Login</sub></td>
+    <td width="50%" valign="top"><a href="images/api2/dashboard.png"><img src="images/api2/dashboard.png" alt="Dashboard de PDIs (visão do RH)" width="100%"></a><br><sub>Dashboard de PDIs (visão do RH)</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="images/api2/gestao-pdis.png"><img src="images/api2/gestao-pdis.png" alt="Gerenciamento de PDIs por situação" width="100%"></a><br><sub>Gerenciamento de PDIs por situação</sub></td>
+    <td width="50%" valign="top"><a href="images/api2/objetivos.png"><img src="images/api2/objetivos.png" alt="Gerenciamento de objetivos" width="100%"></a><br><sub>Gerenciamento de objetivos</sub></td>
+  </tr>
+</table>
+
+*Capturas da aplicação executada localmente a partir do código do repositório, com dados fictícios.*
+
+<details>
+<summary>Diagrama de classes</summary>
+
+![Diagrama de classes do sistema de PDI](images/api2/diagrama-classes.png)
+
+</details>
 
 #### Tecnologias Utilizadas
 
@@ -130,9 +165,22 @@ O desafio consistia em identificar, utilizando dados públicos do Banco Central 
 
 Como solução, desenvolvemos o **Mapa de Oportunidade para Crédito Inclusivo**, uma plataforma web com dashboard, mapa e gráficos interativos, filtros por período e região, simulação de cenários de risco por Monte Carlo e assistente de IA para consultas em linguagem natural sobre os dados. A aplicação utiliza dados obtidos por processos de ETL das séries do SGS do Banco Central.
 
-![Dashboard do Mapa de Oportunidades](api3.png)
-
 [Repositório Git](https://github.com/DanielDPereira/API-3)
+
+#### Telas do Sistema
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="images/api3/mapa.png"><img src="images/api3/mapa.png" alt="Mapa do Brasil e ranking de oportunidade" width="100%"></a><br><sub>Mapa do Brasil e ranking de oportunidade</sub></td>
+    <td width="50%" valign="top"><a href="images/api3/graficos.png"><img src="images/api3/graficos.png" alt="Saldo de crédito e contexto macroeconômico" width="100%"></a><br><sub>Saldo de crédito e contexto macroeconômico</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="images/api3/monte-carlo.png"><img src="images/api3/monte-carlo.png" alt="Simulação de risco por Monte Carlo" width="100%"></a><br><sub>Simulação de risco por Monte Carlo</sub></td>
+    <td width="50%" valign="top"><a href="images/api3/assistente-ia.png"><img src="images/api3/assistente-ia.png" alt="Assistente de IA para consulta aos dados" width="100%"></a><br><sub>Assistente de IA para consulta aos dados</sub></td>
+  </tr>
+</table>
+
+*Quadros extraídos da demonstração em vídeo publicada no repositório do projeto.*
 
 #### Tecnologias Utilizadas
 
@@ -178,9 +226,24 @@ O problema envolvia a falta de padronização na especificação de requisitos, 
 
 Como solução, desenvolvemos o **Sinapse**, uma plataforma web que estrutura backlogs conforme o padrão de especificação da PRO4TECH, valida a qualidade dos requisitos e centraliza conhecimento técnico para consulta. A plataforma conta com recursos assistivos de IA para apoiar a elaboração de requisitos e um chat que responde sobre o acervo com fontes, mantendo o processamento e os modelos de IA em ambiente local.
 
-![Fluxo principal do Sinapse](api4.gif)
+![Fluxo principal do Sinapse](images/api4/fluxo-principal.gif)
 
 [Repositório Git](https://github.com/DanielDPereira/API-4)
+
+#### Telas do Sistema
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="images/api4/projetos.png"><img src="images/api4/projetos.png" alt="Lista de projetos" width="100%"></a><br><sub>Lista de projetos</sub></td>
+    <td width="50%" valign="top"><a href="images/api4/backlog.png"><img src="images/api4/backlog.png" alt="Backlog hierárquico" width="100%"></a><br><sub>Backlog hierárquico</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="images/api4/qualidade-pbi.png"><img src="images/api4/qualidade-pbi.png" alt="Checklist de qualidade de um PBI" width="100%"></a><br><sub>Checklist de qualidade de um PBI</sub></td>
+    <td width="50%" valign="top"><a href="images/api4/copiloto-ia.png"><img src="images/api4/copiloto-ia.png" alt="Copiloto de IA no modo questionador" width="100%"></a><br><sub>Copiloto de IA no modo questionador</sub></td>
+  </tr>
+</table>
+
+*Capturas publicadas pela equipe no repositório do projeto, com dados de demonstração.*
 
 #### Tecnologias Utilizadas
 
