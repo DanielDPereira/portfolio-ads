@@ -12,6 +12,19 @@ Em **novembro de 2025, iniciei meu estágio na IACIT Soluções Tecnológicas**,
 
 Também conquistei a **certificação CTFL (Certified Tester Foundation Level, versão 4.0)** em setembro de 2026, aprofundando meus conhecimentos em fundamentos e práticas de teste de software.
 
+## Índice
+
+* [Contatos](#contatos)
+* [Meus Principais Conhecimentos](#meus-principais-conhecimentos)
+* [Meus Projetos](#meus-projetos)
+
+| Semestre | Projeto | Parceiro | Principais tecnologias | Meu papel |
+| --- | --- | --- | --- | --- |
+| [2025-1](#primeiro-semestre-2025-1) | DevForge | Fatec São José dos Campos | Python, Flask | Desenvolvedor |
+| [2025-2](#segundo-semestre-2025-2) | Sistema de PDI | Youtan | Java, JavaFX, MySQL | Desenvolvedor |
+| [2026-1](#terceiro-semestre-2026-1) | Mapa de Oportunidade para Crédito Inclusivo | DM | Python, FastAPI, React, SQLite | Product Owner e desenvolvedor |
+| [2026-2](#quarto-semestre-2026-2) | Sinapse | PRO4TECH | TypeScript, Node.js, PostgreSQL, Ollama | Product Owner e desenvolvedor |
+
 ## Contatos
 
 * [GitHub](https://github.com/DanielDPereira)
@@ -279,7 +292,7 @@ Atuei como Product Owner e desenvolvedor, participando da definição do produto
 
 #### Soft Skills
 
-Exercitei organização e planejamento como Product Owner ao estruturar o backlog com base no guia de especificação da PRO4TECH e acompanhar as entregas distribuídas em três sprints. A organização dos 66 PBIs, entre épicos, features e tarefas, ajudou a manter a visão das funcionalidades e dos critérios de qualidade.
+Exercitei organização e planejamento como Product Owner ao estruturar o backlog com base no guia de especificação da PRO4TECH e acompanhar as entregas distribuídas em três sprints. A organização do backlog em 6 épicos, 18 features e 66 PBIs ajudou a manter a visão das funcionalidades e dos critérios de qualidade.
 
 Também trabalhei comunicação técnica e compartilhamento de conhecimento ao reorganizar a documentação do repositório, reunindo instruções de instalação, documentação técnica, QA e testes E2E em índices mais claros para os integrantes da equipe e para quem precisasse conhecer ou executar o sistema.
 
