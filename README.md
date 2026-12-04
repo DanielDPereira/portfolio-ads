@@ -147,8 +147,8 @@ Atuei como desenvolvedor. Implementei classes de modelo relacionadas a PDI, obje
 * Java – Uso com autonomia;
 * JavaFX e FXML – Uso com autonomia;
 * MySQL e JDBC/DAO – Uso com autonomia;
-* Criptografia AES com `javax.crypto` – Uso com ajuda;
-* Maven – Uso com ajuda;
+* Criptografia AES com `javax.crypto` – Uso com autonomia;
+* Maven – Uso com autonomia;
 * Git e GitHub – Uso com autonomia.
 
 #### Soft Skills
@@ -207,7 +207,7 @@ Atuei como Product Owner e também desenvolvi grande parte do back-end de dados.
 * Docker e Docker Compose – Uso com autonomia;
 * LLM com *function calling* – Uso com autonomia;
 * Segurança de APIs (Pydantic, CORS e `.env`) – Uso com autonomia;
-* React e TypeScript – Uso com ajuda;
+* React e TypeScript – Uso com autonomia;
 * Product Owner e organização de backlog – Uso com autonomia.
 
 #### Soft Skills
@@ -273,8 +273,8 @@ Atuei como Product Owner e desenvolvedor, participando da definição do produto
 * Server-Sent Events – Uso com autonomia;
 * Testes automatizados em TypeScript – Uso com autonomia;
 * React e Vite – Uso com autonomia;
-* n8n – Uso com ajuda;
-* GitHub Actions – Uso com ajuda;
+* n8n – Uso com autonomia;
+* GitHub Actions – Uso com autonomia;
 * Product Owner e especificação de PBIs – Uso com autonomia.
 
 #### Soft Skills
